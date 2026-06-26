@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Matplotlib 缓存
+.mpl_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 系统临时文件
+*.tmp
+*.bak
+
+# 不上传大型中间产物（图表与报告可按需提交）
+# charts/*.png
+# charts/*.json
+# *.html
+.mpl_cache/
